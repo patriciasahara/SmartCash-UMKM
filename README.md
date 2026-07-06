@@ -55,7 +55,7 @@ database/
 
 ## 👩‍💻 Developer
 
-**Patricia Sahara**
+**Sahara Patricia ft Fatihah Farah**
 
 Program Studi Teknik Komputer  
 Universitas Muhammadiyah Lamongan
